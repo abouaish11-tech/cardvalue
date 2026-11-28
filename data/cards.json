@@ -1733,7 +1733,7 @@
       ],
       "applyUrl": "https://bilt.com/card",
       "bestFor": "Earning on Rent Payments",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-11-27",
       "upcoming": {"date": "2027-01-01", "text": "Cards opened from this date can't choose the 4% Bilt Cash option on rent; Bilt Cash will expire 12 months after it's earned and hotel redemptions will be capped at twice a year. Apply and accept the card by December 31, 2026 to keep the current structure.", "source": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/"}
     },
     {
@@ -1777,7 +1777,7 @@
       ],
       "applyUrl": "https://www.apple.com/apple-card/",
       "bestFor": "Apple Ecosystem Users",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "amex_everyday_preferred",
@@ -1984,7 +1984,7 @@
       ],
       "applyUrl": "https://robinhood.com/creditcard/",
       "bestFor": "Best Flat-Rate in the US",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "alliant_cashback_visa",
@@ -2121,7 +2121,7 @@
       ],
       "applyUrl": "https://www.fidelity.com/spend-save/visa-signature-card",
       "bestFor": "No-Fee 2% + Investing",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "sofi_credit_card",
@@ -2206,7 +2206,7 @@
       ],
       "applyUrl": "https://venmo.com/about/creditcard/",
       "bestFor": "Auto-Optimizing for Venmo Users",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "pnc_cash_rewards",
@@ -2254,7 +2254,7 @@
       ],
       "applyUrl": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
       "bestFor": "Gas + Dining + Groceries Trifecta",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-11-27",
       "rewardCaps": {
         "gas": 8000,
         "dining": 8000,
@@ -4810,7 +4810,7 @@
       ],
       "applyUrl": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
       "bestFor": "JetBlue Flyers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "jetblue_premier",
@@ -4867,7 +4867,7 @@
       ],
       "applyUrl": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
       "bestFor": "JetBlue Premium Flyers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "chase_freedom_rise",
@@ -6475,7 +6475,7 @@
       ],
       "applyUrl": "https://www.onepay.com/credit-card",
       "bestFor": "Walmart Shoppers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "target_circle_credit_card",
@@ -6523,7 +6523,7 @@
       ],
       "applyUrl": "https://www.target.com/circlecard",
       "bestFor": "Target Shoppers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "target_mastercard",
@@ -6574,7 +6574,7 @@
       ],
       "applyUrl": "https://www.target.com/circlecard",
       "bestFor": "Target Shoppers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "sams_club_mastercard",
@@ -6627,7 +6627,7 @@
       ],
       "applyUrl": "https://www.synchrony.com/partner/sams-club",
       "bestFor": "Gas + Sam's Members",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "navy_federal_cashrewards",
@@ -6677,7 +6677,7 @@
       ],
       "applyUrl": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
       "bestFor": "Military Members",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "navy_federal_cashrewards_plus",
@@ -6727,7 +6727,7 @@
       ],
       "applyUrl": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
       "bestFor": "Military Members",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "navy_federal_more_rewards",
@@ -6779,7 +6779,7 @@
       ],
       "applyUrl": "https://www.navyfederal.org/loans-cards/credit-cards/more-rewards.html",
       "bestFor": "Military Everyday Spend",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "penfed_power_cash_rewards",
@@ -6896,7 +6896,7 @@
       ],
       "applyUrl": "https://www.bilt.com/card/obsidian",
       "bestFor": "Renters Who Dine Out",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-11-27",
       "upcoming": {"date": "2027-01-01", "text": "Cards opened from this date can't choose the 4% Bilt Cash option on rent, the $100 hotel credit becomes $100 of Bilt Cash a year, Bilt Cash will expire 12 months after it's earned and hotel redemptions will be capped at twice a year. Apply and accept the card by December 31, 2026 to keep the current structure.", "source": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/"}
     },
     {
@@ -6956,7 +6956,7 @@
       ],
       "applyUrl": "https://www.bilt.com/card/palladium",
       "bestFor": "Premium Renters",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-11-27",
       "upcoming": {"date": "2027-01-01", "text": "Cards opened from this date can't choose the 4% Bilt Cash option on rent, the hotel credits become $600 of Bilt Cash a year ($200 + $400), Bilt Cash will expire 12 months after it's earned and hotel redemptions will be capped at twice a year. Apply and accept the card by December 31, 2026 to keep the current structure.", "source": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/"}
     },
     {
@@ -7054,7 +7054,7 @@
       ],
       "applyUrl": "https://www.gemini.com/credit-card",
       "bestFor": "Crypto Rewards",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "coinbase_one_card",
