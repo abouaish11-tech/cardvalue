@@ -1732,7 +1732,7 @@
       ],
       "applyUrl": "https://bilt.com/card",
       "bestFor": "Earning on Rent Payments",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "apple_card",
@@ -1775,7 +1775,7 @@
       ],
       "applyUrl": "https://www.apple.com/apple-card/",
       "bestFor": "Apple Ecosystem Users",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "amex_everyday_preferred",
@@ -1982,7 +1982,7 @@
       ],
       "applyUrl": "https://robinhood.com/creditcard/",
       "bestFor": "Best Flat-Rate in the US",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "alliant_cashback_visa",
@@ -2119,7 +2119,7 @@
       ],
       "applyUrl": "https://www.fidelity.com/spend-save/visa-signature-card",
       "bestFor": "No-Fee 2% + Investing",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "sofi_credit_card",
@@ -2204,7 +2204,7 @@
       ],
       "applyUrl": "https://venmo.com/about/creditcard/",
       "bestFor": "Auto-Optimizing for Venmo Users",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "pnc_cash_rewards",
@@ -2252,7 +2252,7 @@
       ],
       "applyUrl": "https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html",
       "bestFor": "Gas + Dining + Groceries Trifecta",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-11-27",
       "rewardCaps": {
         "gas": 8000,
         "dining": 8000,
@@ -4806,7 +4806,7 @@
       ],
       "applyUrl": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
       "bestFor": "JetBlue Flyers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "jetblue_premier",
@@ -4863,7 +4863,7 @@
       ],
       "applyUrl": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
       "bestFor": "JetBlue Premium Flyers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "chase_freedom_rise",
@@ -6471,7 +6471,7 @@
       ],
       "applyUrl": "https://www.onepay.com/credit-card",
       "bestFor": "Walmart Shoppers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "target_circle_credit_card",
@@ -6519,7 +6519,7 @@
       ],
       "applyUrl": "https://www.target.com/circlecard",
       "bestFor": "Target Shoppers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "target_mastercard",
@@ -6570,7 +6570,7 @@
       ],
       "applyUrl": "https://www.target.com/circlecard",
       "bestFor": "Target Shoppers",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "sams_club_mastercard",
@@ -6623,7 +6623,7 @@
       ],
       "applyUrl": "https://www.synchrony.com/partner/sams-club",
       "bestFor": "Gas + Sam's Members",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "navy_federal_cashrewards",
@@ -6673,7 +6673,7 @@
       ],
       "applyUrl": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
       "bestFor": "Military Members",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "navy_federal_cashrewards_plus",
@@ -6723,7 +6723,7 @@
       ],
       "applyUrl": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
       "bestFor": "Military Members",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "navy_federal_more_rewards",
@@ -6775,7 +6775,7 @@
       ],
       "applyUrl": "https://www.navyfederal.org/loans-cards/credit-cards/more-rewards.html",
       "bestFor": "Military Everyday Spend",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "penfed_power_cash_rewards",
@@ -6892,7 +6892,7 @@
       ],
       "applyUrl": "https://www.bilt.com/card/obsidian",
       "bestFor": "Renters Who Dine Out",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "bilt_palladium",
@@ -6951,7 +6951,7 @@
       ],
       "applyUrl": "https://www.bilt.com/card/palladium",
       "bestFor": "Premium Renters",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "paypal_cashback_mastercard",
@@ -7048,7 +7048,7 @@
       ],
       "applyUrl": "https://www.gemini.com/credit-card",
       "bestFor": "Crypto Rewards",
-      "lastVerified": "2026-11-21"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "coinbase_one_card",
