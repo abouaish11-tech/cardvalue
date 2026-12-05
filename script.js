@@ -428,6 +428,28 @@ const CREDIT_TYPE_LABELS = {
   coupon:    'Merchant coupon',
 };
 
+/** How often a statement credit resets, read from its description.
+ *  `calendar` is true when the reset follows the calendar (monthly, quarterly,
+ *  half-year, calendar year), so an unused balance is gone on Dec 31; card-year
+ *  credits run to the cardholder's anniversary instead. Null when the text
+ *  doesn't say. Display only: the ranking never reads this. */
+function creditCadence(credit) {
+  const t = `${credit.label || ''} ${credit.desc || ''}`.toLowerCase();
+  if (/anniversary|cardmember year|card ?year|membership year|account year/.test(t)) return { key: 'anniv', label: 'per card year', calendar: false };
+  if (/semi-?annual|twice a year|every six months|jan[-\u2013\u2014]jun|january.{0,20}june|first half|second half|half[- ]year/.test(t)) return { key: 'semi', label: 'twice a year', calendar: true };
+  if (/quarter/.test(t)) return { key: 'quarter', label: 'quarterly', calendar: true };
+  if (/\/mo\b|\/month|a month|per month|monthly|each month|every month/.test(t)) return { key: 'month', label: 'monthly', calendar: true };
+  if (/calendar year|per calendar/.test(t)) return { key: 'year', label: 'per calendar year', calendar: true };
+  if (/per year|each year|every year|annually|once a year|a year\b|\/yr\b/.test(t)) return { key: 'yearly', label: 'yearly', calendar: false };
+  return null;
+}
+/** The year-end reminder shows in November and December only. */
+function yearEndCreditsNote(calendarCount, total, now = new Date()) {
+  if (!calendarCount || now.getMonth() < 10) return '';
+  const which = calendarCount === total ? 'All of these credits' : `${calendarCount} of these ${total} credits`;
+  return `<div class="credits-yearend"><strong>${now.getMonth() === 11 ? 'December check.' : 'Year-end check.'}</strong> ${which} reset on the calendar. Any monthly, quarterly, half-year or calendar-year amount you haven't used by Dec 31 is gone, not carried over. Credits marked "per card year" run to your card anniversary instead.</div>`;
+}
+
 function creditRealisticValue(credit) {
   const rate = credit.utilization != null
     ? credit.utilization
@@ -1461,14 +1483,17 @@ function openDetail(card) {
         <div class="detail-section-title">Statement credits, and what they're really worth</div>
         <div class="credits-list">
     `;
+    let calendarCredits = 0;
     for (const credit of card.credits) {
       const realistic = creditRealisticValue(credit);
       const typeLabel = CREDIT_TYPE_LABELS[credit.type] || '';
       const discounted = realistic < credit.value;
+      const cadence = creditCadence(credit);
+      if (cadence && cadence.calendar) calendarCredits++;
       html += `
         <div class="credit-item">
           <div class="credit-header">
-            <span class="credit-label">${credit.label}${typeLabel ? ` <span class="credit-type-badge credit-type-${credit.type}">${typeLabel}</span>` : ''}</span>
+            <span class="credit-label">${credit.label}${typeLabel ? ` <span class="credit-type-badge credit-type-${credit.type}">${typeLabel}</span>` : ''}${cadence ? ` <span class="credit-cadence" title="How often this credit resets, from the issuer's terms">${cadence.label}</span>` : ''}</span>
             <span class="credit-value">${discounted ? `<s class="credit-face">$${credit.value.toLocaleString()}</s> ~$${realistic.toLocaleString()}/yr` : `$${credit.value.toLocaleString()}/yr`}</span>
           </div>
           <div class="credit-desc">${credit.desc}</div>
@@ -1483,6 +1508,7 @@ function openDetail(card) {
             </div>
           </div>
         </div>
+        ${yearEndCreditsNote(calendarCredits, card.credits.length)}
         ${card.creditsCaveat ? `<div class="credits-caveat">${card.creditsCaveat}</div>` : ''}
         <p class="credits-disclaimer">* Each credit is valued by how usable it is in practice: automatic 100%, flexible 90%, monthly expiring 60%, portal-only 50%, single-merchant 30%. The advertised amount is shown struck through.</p>
       </div>

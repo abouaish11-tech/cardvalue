@@ -444,6 +444,13 @@ button, input, select { font-family: inherit; }
 .credit-type-automatic, .credit-type-flexible { color: var(--green); background: var(--green-soft); }
 .credit-type-drip, .credit-type-portal { color: var(--amber); background: var(--amber-soft); }
 .credit-type-coupon { color: var(--red); background: var(--red-soft); }
+.credit-cadence {
+  display: inline-block; font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: var(--pill);
+  margin-left: 6px; vertical-align: middle; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--muted); background: var(--surface); border: 1px solid var(--line);
+}
+.credits-yearend { background: var(--surface-2); border-left: 3px solid var(--amber); border-radius: var(--radius-sm); padding: 12px 14px; font-size: 13px; color: var(--ink-2); margin-top: 12px; line-height: 1.5; }
+.credits-yearend strong { color: var(--ink); }
 
 /* ---- DETAIL DRAWER ---- */
 .detail-overlay { display: none; position: fixed; inset: 0; background: rgba(23, 20, 18, 0.45); z-index: 100; }
