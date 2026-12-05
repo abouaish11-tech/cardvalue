@@ -1081,13 +1081,15 @@ function renderStage(ranked, lockedIds) {
   const credits = calcRealisticCredits(card);
   const fee = card.annualFee + (card.membershipRequired ? card.membershipRequired.cost : 0);
   const monthly = Object.values(currentSpending).reduce((a, b) => a + (Number(b) || 0), 0);
-  const plain = Math.round(monthly * 12 * 0.01);
+  // The honest yardstick is a no-annual-fee 2% card (Citi Double Cash, Wells Fargo
+  // Active Cash, Fidelity), not a 1% card nobody should carry.
+  const flat2 = Math.round(monthly * 12 * 0.02);
   document.getElementById('stageWho').innerHTML = locked
     ? `Your #${rank} of ${ranked.length} · unlock to see which card it is`
     : `Your #${rank} of ${ranked.length} · <b>${escHTML(card.name)}</b>${isDiscontinued(card) ? ' · <span class="closed-inline">closed to new applicants</span>' : ''}`;
   document.getElementById('stageBig').innerHTML = `${fmtNet(net)}<small>a year</small>`;
   document.getElementById('stageMath').textContent =
-    `$${earned.toLocaleString()} in rewards · ${credits > 0 ? `about $${credits.toLocaleString()} in credits you'd use` : 'no statement credits'} · $${fee.toLocaleString()} annual fee · a basic 1% card would earn $${plain.toLocaleString()}`;
+    `$${earned.toLocaleString()} in rewards · ${credits > 0 ? `about $${credits.toLocaleString()} in credits you'd use` : 'no statement credits'} · $${fee.toLocaleString()} annual fee · a no-fee 2% card would earn $${flat2.toLocaleString()}`;
 
   const licensed = !PAYWALL.enabled || isLicensed();
   const apply = document.getElementById('stageApply');
