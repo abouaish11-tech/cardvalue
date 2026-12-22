@@ -108,7 +108,7 @@
 | **Gas** | 3% at U.S. gas stations |
 | **Streaming** | 6% on select U.S. streaming |
 | **Other** | 1% |
-| **Sign-Up Bonus** | $250 after $3,000 spend in 6 months |
+| **Sign-Up Bonus** | $300 after $3,000 spend in 6 months |
 | **Top Perks** | 6% grocery rate (best in class); Up to $10/mo Disney+/Hulu/ESPN+ credit; 0% intro APR for 12 months; Excludes Costco, Walmart, Target |
 
 ---
@@ -124,7 +124,7 @@
 | **Gas** | 3% at U.S. gas stations (up to $6,000/yr, then 1%) |
 | **Online Retail** | 3% U.S. online retail (up to $6,000/yr, then 1%) |
 | **Other** | 1% |
-| **Sign-Up Bonus** | $150 after $2,000 spend in 6 months |
+| **Sign-Up Bonus** | $200 after $2,000 spend in 6 months |
 | **Top Perks** | No annual fee with decent grocery/gas rates; 0% intro APR for 15 months; Streaming statement credit |
 
 ---
@@ -403,7 +403,7 @@ All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Masterca
 | **Amazon.com** | 5% (3% without Prime) |
 | **Transit** | 2% |
 | **Other** | 1% |
-| **Sign-Up Bonus** | $150 Amazon Gift Card instantly upon approval (Prime members only) |
+| **Sign-Up Bonus** | $200 Amazon Gift Card instantly upon approval (Prime members only; limited-time, normally $150) |
 | **Top Perks** | 5% at Amazon/Whole Foods (best Amazon earning rate); No foreign transaction fees; Rotating 10%+ back on select Amazon categories; Auto rental coverage; Lost luggage reimbursement |
 
 ---
