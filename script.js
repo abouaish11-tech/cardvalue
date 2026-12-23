@@ -2054,10 +2054,10 @@ const PAYWALL = {
   benefitId: '669eea83-dcc3-4480-86cf-b701c61dbcaa',
   // Customer portal where buyers can re-read their key.
   portalUrl: 'https://polar.sh/card-value/portal',
-  price: '$9',            // launch price; must match the Polar product price
-  regularPrice: '$19',     // shown crossed out during the launch offer
+  price: '$9',            // launch-offer price (the offer ended Nov 30, so this is no longer shown)
+  regularPrice: '$29',     // the price shown and charged now; must match the Polar product price
   // Launch offer ends at the end of Nov 30 US Eastern time. After this, the bar
-  // hides and the site shows the regular price again (set Polar back to $19 too).
+  // hides and the site shows the regular price again (Polar product is $29).
   offerEnds: '2026-12-01T05:00:00Z',
   freeRanks: [4, 5],      // only these net-value ranks stay visible unlicensed
 };
