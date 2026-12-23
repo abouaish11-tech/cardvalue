@@ -1598,7 +1598,7 @@ function openDetail(card) {
 
     html += `
       <div class="detail-section tier-section ${isBoosted ? 'is-boosted' : ''}">
-        <div class="detail-section-title">${card.tierRewards.program} ${isBoosted ? '<span class="tier-active-pill">Active</span>' : '<span class="tier-eligible-pill">Eligible</span>'}</div>
+        <div class="detail-section-title">${card.tierRewards.displayName || card.tierRewards.program} ${isBoosted ? '<span class="tier-active-pill">Active</span>' : '<span class="tier-eligible-pill">Eligible</span>'}</div>
         ${!isBoosted ? `
           <p class="tier-cta">Open the Personalize panel and enter your deposits at ${card.tierRewards.depositBank} to see your boosted rewards.</p>
         ` : ''}
