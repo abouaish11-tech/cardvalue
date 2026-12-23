@@ -28,7 +28,7 @@
 | **Gas** | 1x |
 | **Other** | 1x |
 | **Sign-Up Bonus** | 100,000 points after $6,000 spend in 3 months |
-| **Top Perks** | $300 annual travel credit; Up to $500/yr credit for The Edit (Chase luxury hotels); Up to $300/yr Exclusive Tables dining credit; Up to $300/yr StubHub credit; Up to $250/yr Apple TV+/Music credit; $300/yr DoorDash credits + DashPass; Up to $120/yr Peloton credit; Chase Sapphire Lounge + Priority Pass access; IHG Platinum Elite status |
+| **Top Perks** | $300 annual travel credit; Up to $500/yr credit for The Edit (Chase luxury hotels); Up to $300/yr Exclusive Tables dining credit; Up to $300/yr StubHub credit; Up to $250/yr Apple TV+/Music credit; $420/yr DoorDash promos + DashPass; Up to $120/yr Peloton credit; Chase Sapphire Lounge + Priority Pass access; IHG Platinum Elite status |
 
 ---
 
@@ -403,7 +403,7 @@ All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Masterca
 | **Amazon.com** | 5% (3% without Prime) |
 | **Transit** | 2% |
 | **Other** | 1% |
-| **Sign-Up Bonus** | $150 Amazon Gift Card instantly upon approval (Prime members only) |
+| **Sign-Up Bonus** | $200 Amazon Gift Card instantly upon approval (Prime members only; limited-time, normally $150) |
 | **Top Perks** | 5% at Amazon/Whole Foods (best Amazon earning rate); No foreign transaction fees; Rotating 10%+ back on select Amazon categories; Auto rental coverage; Lost luggage reimbursement |
 
 ---
