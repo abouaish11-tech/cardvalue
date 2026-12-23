@@ -1902,6 +1902,7 @@ function applyPersonalization() {
   isPersonalized = true;
   try { localStorage.setItem(GATE_KEYS.spending, JSON.stringify(currentSpending)); } catch (e) {}
   saveFive24();
+  track('spending_own_done');
   completeGateChoice('mine');
   document.querySelector('.default-profile-label').innerHTML = `
     <span class="profile-dot personalized"></span>
@@ -2249,7 +2250,15 @@ function setGateBlur(on) {
   document.body.classList.toggle('gate-open', on);
 }
 
+/** Anonymous usage counts for Google Analytics (no personal data, no spending amounts). */
+function track(name, params) {
+  try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
+}
+
 function showGate(step) {
+  // The paywall: counted each time the pay step opens for someone who hasn't paid
+  // (not the key-entry screen people land on after checkout).
+  if (step === 'pay' && !isLicensed() && !postCheckout) track('paywall_shown');
   document.getElementById('gateStepChoice').hidden = step !== 'choice';
   document.getElementById('gateStepPay').hidden = step !== 'pay';
   gateEl().hidden = false;
@@ -2428,13 +2437,16 @@ function initGate() {
     const label = document.querySelector('.default-profile-label');
     if (label) label.innerHTML = '<span class="profile-dot default"></span> Ranked by average American spending';
     renderCards();
+    track('spending_average');
     completeGateChoice('avg');
   });
   document.getElementById('gateMine').addEventListener('click', () => {
+    track('spending_own_start');
     gatePending = true;
     gateEl().hidden = true;             // step aside; blur stays on behind the drawer
     openPersonalizeDrawer();
   });
+  buy.addEventListener('click', () => track('checkout_click'));
   document.getElementById('gateLicenseGo').addEventListener('click', activateLicense);
   document.getElementById('gateLicense').addEventListener('keydown', (e) => {
     if (e.key === 'Enter') activateLicense();
