@@ -61,7 +61,7 @@
 | **Rotating Categories** | 5% on up to $1,500/quarter (activation required) |
 | **Other** | 1% |
 | **Sign-Up Bonus** | $200 after $500 spend in 3 months |
-| **Top Perks** | Rotating 5% categories each quarter; 0% intro APR for 15 months; Cell phone protection (up to $800/claim); Rental car insurance; Earns Ultimate Rewards (poolable with Sapphire) |
+| **Top Perks** | Rotating 5% categories each quarter; 0% intro APR for 15 months; No foreign transaction fees; Rental car insurance; Earns Ultimate Rewards (poolable with Sapphire) |
 
 ---
 
