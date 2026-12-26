@@ -92,8 +92,8 @@
 | **Travel (Hotels)** | 2x prepaid via Amex Travel; 1x other |
 | **Gas** | 1x |
 | **Other** | 1x |
-| **Sign-Up Bonus** | Up to 100,000 points after $6,000 spend in 6 months |
-| **Top Perks** | $120/yr Uber Cash ($10/mo); Up to $120/yr dining credit (Grubhub, Cheesecake Factory, Goldbelly, Wine.com, Five Guys); $100/yr Resy credit ($50 semi-annually); $84/yr Dunkin' credit ($7/mo); No foreign transaction fees; Free additional Gold cards (up to 5) |
+| **Sign-Up Bonus** | Up to 100,000 points after $8,000 spend in 6 months |
+| **Top Perks** | $120/yr Uber Cash ($10/mo); Up to $120/yr dining credit (Grubhub, Buffalo Wild Wings, Five Guys, Cheesecake Factory, Wonder); $100/yr Resy credit ($50 semi-annually); $84/yr Dunkin' credit ($7/mo); No foreign transaction fees; Free additional Gold cards (up to 5) |
 
 ---
 
