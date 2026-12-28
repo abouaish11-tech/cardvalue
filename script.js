@@ -977,7 +977,7 @@ const STAGE_ISSUER_SHORT = {
   'American Express': 'Amex', 'Chase (Amazon)': 'Amazon', 'Wells Fargo (Bilt)': 'Bilt', 'Goldman Sachs (Apple)': 'Apple',
   'Robinhood (Coastal Community Bank)': 'Robinhood', 'SoFi (The Bank of Missouri)': 'SoFi', 'Synchrony (Venmo)': 'Venmo',
   'Elan Financial (Fidelity)': 'Fidelity', 'Alliant Credit Union': 'Alliant',
-  'Bank of America (Alaska/Hawaiian)': 'Bank of America', 'Barclays (JetBlue)': 'Barclays', 'Cardless (Bilt)': 'Bilt',
+  'Bank of America (Alaska/Hawaiian)': 'Bank of America', 'Barclays (JetBlue)': 'Barclays', 'Column N.A. (Bilt)': 'Bilt',
   'First Electronic Bank (Coinbase / Cardless)': 'Coinbase', 'First Electronic Bank (Rakuten / Imprint)': 'Rakuten',
   'Navy Federal Credit Union': 'Navy Federal', 'PenFed Credit Union': 'PenFed', 'Synchrony (PayPal)': 'PayPal',
   "Synchrony (Sam's Club)": "Sam's Club", 'Synchrony (Walmart OnePay)': 'OnePay', 'TD Bank (Target)': 'Target',
