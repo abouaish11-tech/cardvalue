@@ -13,7 +13,7 @@
 | **Gas** | 3x (gas stations and EV charging; added in the 2026 refresh) |
 | **Other** | 1x |
 | **Sign-Up Bonus** | 75,000 points after $5,000 spend in 3 months |
-| **Top Perks** | $100 annual hotel credit (Chase Travel); 10% anniversary points bonus on prior year spend; DoorDash DashPass through 12/31/2027; No foreign transaction fees; Points transfer to Hyatt, Southwest, United, etc. |
+| **Top Perks** | $100 annual hotel credit (Chase Travel); DoorDash DashPass through 12/31/2029; No foreign transaction fees; Points transfer to Hyatt, Southwest, United, etc. |
 
 ---
 
@@ -61,7 +61,7 @@
 | **Rotating Categories** | 5% on up to $1,500/quarter (activation required) |
 | **Other** | 1% |
 | **Sign-Up Bonus** | $200 after $500 spend in 3 months |
-| **Top Perks** | Rotating 5% categories each quarter; 0% intro APR for 15 months; Cell phone protection (up to $800/claim); Rental car insurance; Earns Ultimate Rewards (poolable with Sapphire) |
+| **Top Perks** | Rotating 5% categories each quarter; 0% intro APR for 15 months; No foreign transaction fees; Rental car insurance; Earns Ultimate Rewards (poolable with Sapphire) |
 
 ---
 
@@ -92,8 +92,8 @@
 | **Travel (Hotels)** | 2x prepaid via Amex Travel; 1x other |
 | **Gas** | 1x |
 | **Other** | 1x |
-| **Sign-Up Bonus** | Up to 100,000 points after $6,000 spend in 6 months |
-| **Top Perks** | $120/yr Uber Cash ($10/mo); Up to $120/yr dining credit (Grubhub, Cheesecake Factory, Goldbelly, Wine.com, Five Guys); $100/yr Resy credit ($50 semi-annually); $84/yr Dunkin' credit ($7/mo); No foreign transaction fees; Free additional Gold cards (up to 5) |
+| **Sign-Up Bonus** | Up to 100,000 points after $8,000 spend in 6 months |
+| **Top Perks** | $120/yr Uber Cash ($10/mo); Up to $120/yr dining credit (Grubhub, Buffalo Wild Wings, Five Guys, Cheesecake Factory, Wonder); $100/yr Resy credit ($50 semi-annually); $84/yr Dunkin' credit ($7/mo); No foreign transaction fees; Free additional Gold cards (up to 5) |
 
 ---
 
@@ -296,7 +296,7 @@
 | **Gas** | 1.5x |
 | **Other** | 1.5x |
 | **Sign-Up Bonus** | 60,000 points ($600 value) after $4,000 spend in 90 days |
-| **Top Perks** | $100/yr airline incidental credit; Global Entry/TSA PreCheck credit (every 4 years); Preferred Rewards boost (25%-75% more rewards with BofA/Merrill balances); No foreign transaction fees; Travel insurance protections |
+| **Top Perks** | $100/yr airline incidental credit; Global Entry/TSA PreCheck credit (every 4 years); BofA Rewards boost (10%-75% more rewards; tiers at $30K / $100K / $1M balances); No foreign transaction fees; Travel insurance protections |
 
 ---
 
@@ -311,7 +311,7 @@
 | **Spending Cap** | 3% and 2% apply to first $2,500 combined per quarter |
 | **Choice Categories Include** | Gas, online shopping, dining, travel, drugstores, home improvement, etc. |
 | **Sign-Up Bonus** | $200 after $1,000 spend in 90 days |
-| **Top Perks** | Choose your own 3% category (change monthly); 0% intro APR for 15 months; Preferred Rewards boost up to 5.25% on choice category; 2% grocery rate |
+| **Top Perks** | Choose your own 3% category (change monthly); 0% intro APR for 15 months; BofA Rewards boost up to 5.25% on choice category ($1M Premier tier); 2% grocery rate |
 
 ---
 
@@ -387,7 +387,7 @@ All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Masterca
 | **Select Partners** | 3% (Nike, Uber, T-Mobile, Walgreens, Ace Hardware, etc.) |
 | **Other** | 2% (Apple Pay); 1% (physical card) |
 | **Sign-Up Bonus** | $75 after $75 spend in 30 days (through Credit Karma, limited-time through 3/31/2026) |
-| **Top Perks** | Daily Cash (rewards paid daily); No fees at all (no annual, foreign transaction, or late fees); High-yield savings account (4.40% APY); Clean titanium card design; Privacy-focused |
+| **Top Perks** | Daily Cash (rewards paid daily); No fees at all (no annual, foreign transaction, or late fees); High-yield savings account (3.75% APY); Clean titanium card design; Privacy-focused |
 
 ---
 
