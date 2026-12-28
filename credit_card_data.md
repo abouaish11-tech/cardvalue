@@ -61,7 +61,7 @@
 | **Rotating Categories** | 5% on up to $1,500/quarter (activation required) |
 | **Other** | 1% |
 | **Sign-Up Bonus** | $200 after $500 spend in 3 months |
-| **Top Perks** | Rotating 5% categories each quarter; 0% intro APR for 15 months; Cell phone protection (up to $800/claim); Rental car insurance; Earns Ultimate Rewards (poolable with Sapphire) |
+| **Top Perks** | Rotating 5% categories each quarter; 0% intro APR for 15 months; No foreign transaction fees; Rental car insurance; Earns Ultimate Rewards (poolable with Sapphire) |
 
 ---
 
@@ -92,8 +92,8 @@
 | **Travel (Hotels)** | 2x prepaid via Amex Travel; 1x other |
 | **Gas** | 1x |
 | **Other** | 1x |
-| **Sign-Up Bonus** | Up to 100,000 points after $6,000 spend in 6 months |
-| **Top Perks** | $120/yr Uber Cash ($10/mo); Up to $120/yr dining credit (Grubhub, Cheesecake Factory, Goldbelly, Wine.com, Five Guys); $100/yr Resy credit ($50 semi-annually); $84/yr Dunkin' credit ($7/mo); No foreign transaction fees; Free additional Gold cards (up to 5) |
+| **Sign-Up Bonus** | Up to 100,000 points after $8,000 spend in 6 months |
+| **Top Perks** | $120/yr Uber Cash ($10/mo); Up to $120/yr dining credit (Grubhub, Buffalo Wild Wings, Five Guys, Cheesecake Factory, Wonder); $100/yr Resy credit ($50 semi-annually); $84/yr Dunkin' credit ($7/mo); No foreign transaction fees; Free additional Gold cards (up to 5) |
 
 ---
 
