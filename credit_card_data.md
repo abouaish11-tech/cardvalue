@@ -13,7 +13,7 @@
 | **Gas** | 3x (gas stations and EV charging; added in the 2026 refresh) |
 | **Other** | 1x |
 | **Sign-Up Bonus** | 75,000 points after $5,000 spend in 3 months |
-| **Top Perks** | $100 annual hotel credit (Chase Travel); DoorDash DashPass through 12/31/2029; No foreign transaction fees; Points transfer to Hyatt, Southwest, United, etc. |
+| **Top Perks** | $100 annual hotel credit (Chase Travel); DoorDash DashPass through 12/31/2029; No foreign transaction fees; Points transfer to Hyatt, Southwest, United, etc.; Global Entry / TSA PreCheck / NEXUS credit (up to $120 every 4 years) |
 
 ---
 
@@ -28,7 +28,7 @@
 | **Gas** | 1x |
 | **Other** | 1x |
 | **Sign-Up Bonus** | 100,000 points after $6,000 spend in 3 months |
-| **Top Perks** | $300 annual travel credit; Up to $500/yr credit for The Edit (Chase luxury hotels); Up to $300/yr Exclusive Tables dining credit; Up to $300/yr StubHub credit; Up to $250/yr Apple TV+/Music credit; $420/yr DoorDash promos + DashPass; Up to $120/yr Peloton credit; Chase Sapphire Lounge + Priority Pass access; IHG Platinum Elite status |
+| **Top Perks** | $300 annual travel credit; Up to $500/yr credit for The Edit (Chase luxury hotels); Up to $300/yr Exclusive Tables dining credit; Up to $300/yr StubHub credit; Up to $250/yr Apple TV+/Music credit; $420/yr DoorDash promos + DashPass; Up to $120/yr Peloton credit; Chase Sapphire Lounge + Priority Pass access; IHG Platinum Elite status; Global Entry / TSA PreCheck / NEXUS credit (up to $120 every 4 years) |
 
 ---
 
