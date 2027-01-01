@@ -366,9 +366,9 @@
 
 ### Bilt 2.0 Replacement Cards (Launched Feb. 7, 2026)
 
-**Bilt Blue** ($0 annual fee): 1x on everyday spend; 4% Bilt Cash option; earns on rent/mortgage
-**Bilt Obsidian** ($95 annual fee): 3x dining or grocery (grocery up to $25K/yr); 2x travel; 1x other; $100 hotel credit
-**Bilt Palladium** ($495 annual fee): Premium perks; $400 hotel credit; Priority Pass
+**Bilt Blue** ($0 annual fee): 1x on everyday spend; earns on rent/mortgage
+**Bilt Obsidian** ($95 annual fee): 3x dining or grocery (grocery up to $25K/yr); 2x travel; 1x other; $100 Bilt Cash a year
+**Bilt Palladium** ($495 annual fee): Premium perks; $600 Bilt Cash a year; Priority Pass
 
 All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Mastercard network; issued by Column N.A.
 
