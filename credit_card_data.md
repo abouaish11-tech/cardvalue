@@ -366,9 +366,9 @@
 
 ### Bilt 2.0 Replacement Cards (Launched Feb. 7, 2026)
 
-**Bilt Blue** ($0 annual fee): 1x on everyday spend; 4% Bilt Cash option; earns on rent/mortgage
-**Bilt Obsidian** ($95 annual fee): 3x dining or grocery (grocery up to $25K/yr); 2x travel; 1x other; $100 hotel credit
-**Bilt Palladium** ($495 annual fee): Premium perks; $400 hotel credit; Priority Pass
+**Bilt Blue** ($0 annual fee): 1x on everyday spend; earns on rent/mortgage
+**Bilt Obsidian** ($95 annual fee): 3x dining or grocery (grocery up to $25K/yr); 2x travel; 1x other; $100 Bilt Cash a year
+**Bilt Palladium** ($495 annual fee): Premium perks; $600 Bilt Cash a year; Priority Pass
 
 All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Mastercard network; issued by Column N.A.
 
@@ -440,10 +440,8 @@ All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Masterca
 
 ## Announced changes (not yet in the numbers)
 
-`data/cards.json` can carry an `upcoming` list on a card: `effective` date, `text`, `source`, `sourceName`, optional `announced`. The site shows it in the card's drawer and as a "change from <month>" marker in the table, and hides it by itself once the effective date has passed. The ranking keeps using today's values; when a change takes effect, update the value and remove the entry. Entries as of 2026-11-07 (from press coverage, to be confirmed on the issuer's page):
+`data/cards.json` can carry an `upcoming` list on a card: `effective` date, `text`, `source`, `sourceName`, optional `announced`. The site shows it in the card's drawer and as a "change from <month>" marker in the table, and hides it by itself once the effective date has passed. The ranking keeps using today's values; when a change takes effect, update the value and remove the entry. Entries as of 2027-01-01 (from press coverage, to be confirmed on the issuer's page):
 
 - Citi AAdvantage Platinum Select: fee $99 → $150 at renewals after Jan 24, 2027 (first year $0); adds $100 in-flight credit and up to $120 Global Entry/TSA PreCheck (CNBC, Oct 27, 2026).
-- Amex Platinum: FHR stays need two nights to count toward the $600 hotel credit from Jan 1, 2027; Airbnb Luxe added (One Mile at a Time).
-- Chase Sapphire Reserve / Reserve for Business: The Edit credit also covers 10,000+ vacation homes (4-night minimum) from Jan 1, 2027; Business card's Edit credit rises to $1,000 (NerdWallet, Fast Company, Nov 5, 2026).
-- Bilt Blue / Obsidian / Palladium: from Jan 1, 2027 no 4% Bilt Cash option for new cardholders, Bilt Cash expires 12 months after earning, Hyatt transfers 4:3 (The Points Guy, Oct 27, 2026).
-- Southwest Plus / Premier / Priority: card bonuses stop counting toward the Companion Pass from 2027; approvals by Dec 2, 2026 still count (The Points Guy).
+
+Removed on 2027-01-01 because they took effect and the verifier applied the values: Amex Platinum FHR two-night minimum, Sapphire Reserve / Reserve for Business Edit credit changes, the three Bilt cards' 2027 changes, and the Southwest Companion Pass bonus cutoff.
