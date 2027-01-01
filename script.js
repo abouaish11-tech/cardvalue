@@ -936,7 +936,7 @@ function renderCards() {
       </td>
       ${orderedCols.map(c => cellMap[c.key]).join('')}
       <td class="td-apply">${isDiscontinued(card) ? closedBadgeHTML() : `<a href="${card.applyUrl}" target="_blank" rel="noopener" class="apply-link" data-card-id="${card.id}" data-card-name="${card.name}" data-card-issuer="${card.issuer}" data-apply-location="table" onclick="event.stopPropagation()">Apply</a>`}</td>
-      <td class="td-compare"><input type="checkbox" class="compare-check" title="Add to compare" ${isCompared ? 'checked' : ''} /></td>
+      <td class="td-compare"><input type="checkbox" class="compare-check" title="Add to compare" aria-label="Compare ${escHTML(card.name)}" ${isCompared ? 'checked' : ''} /></td>
     `;
 
     el.addEventListener('click', (e) => {
@@ -1254,9 +1254,54 @@ function keepOrDowngradeHTML(card, netValue, totalFee) {
         <div class="keep-verdict">${verdict}</div>
         <p class="keep-detail">${detail}</p>
         <p class="keep-note">Numbers use your spending and our credit discounts; the sign-up bonus is not counted, since this is the renewal question. Most issuers refund the annual fee if you close within about 30 days of it posting (rules vary). Confirm any product change with the issuer.</p>
+        ${tone === 'keep' ? '' : beforeYouCancelHTML(card, best)}
       </div>
     </div>
   `;
+}
+
+/** "Before you cancel or downgrade": the order of operations people get burned
+ *  by (retention offers, stranded points, unused credits, and cancelling to
+ *  re-apply for a bonus that is now once per lifetime). Pure display, under the
+ *  downgrade and cancel verdicts only; nothing here feeds the ranking. */
+const BANK_POINT_CURRENCIES = new Set(['chase_ur', 'amex_mr', 'citi_ty', 'capital_one_miles', 'bilt_points', 'wells_fargo_pts', 'usbank_pts', 'bofa_pts']);
+function repeatBonusRule(card) {
+  const id = card.id || '';
+  if (/^amex_|^delta_|^hilton_|^marriott_bonvoy_(brilliant|bevy|business)/.test(id) || card.issuer === 'American Express') {
+    return 'American Express pays each card\'s welcome bonus once per lifetime, so closing and re-applying later earns nothing.';
+  }
+  if (/^chase_sapphire/.test(id)) {
+    return 'Since 2026 each Sapphire card pays its bonus once per lifetime, so closing and re-applying later earns nothing.';
+  }
+  if (/^citi_strata/.test(id)) {
+    return 'Citi now pays the Strata bonuses once per lifetime, so closing and re-applying later earns nothing.';
+  }
+  if (/^capital_one_venture/.test(id)) {
+    return 'Capital One won\'t pay this card\'s bonus again within 48 months of your last one.';
+  }
+  return 'Most issuers won\'t pay a card\'s bonus again for 24 to 48 months after your last one, and some now pay it only once per lifetime.';
+}
+function beforeYouCancelHTML(card, best) {
+  const steps = [];
+  steps.push('<strong>Ask before the fee posts.</strong> Call or chat and ask whether there is a retention offer on the account. Offers mostly appear before the fee posts, and most people get none, so decide as if there won\'t be one.');
+  if (card.credits && card.credits.length) {
+    const n = card.credits.length;
+    steps.push(`<strong>Use this year\'s credits first.</strong> This card has ${n} statement credit${n === 1 ? '' : 's'}. Anything unused is gone the day the account closes.`);
+  }
+  if (BANK_POINT_CURRENCIES.has(card.currency)) {
+    const name = (CURRENCY_FULL_NAMES[card.currency] || '').split(' — ')[0] || 'The card\'s points';
+    steps.push(`<strong>Move or use your points.</strong> ${name} points can be forfeited when the account that holds them closes${best ? `; a downgrade to ${escHTML(best.card.name)} keeps them` : ', unless another card in the same programme holds them'}.`);
+  } else if (NON_CASHABLE_CURRENCIES.has(card.currency)) {
+    const prog = (CURRENCY_FULL_NAMES[card.currency] || 'loyalty').split(' — ')[0].replace(/ (points|miles)$/, '');
+    steps.push(`<strong>Your points are safe.</strong> They sit in your ${prog} account, not on the card, so closing the card doesn\'t touch them.`);
+  }
+  steps.push(`<strong>Don\'t cancel to re-apply.</strong> ${repeatBonusRule(card)}`);
+  steps.push(`<strong>Downgrade over close where you can.</strong> A product change keeps the account\'s age and credit line${best ? `, and ${escHTML(best.card.name)} is the natural target here` : ''}; closing removes both from your credit file over time.`);
+  return `
+    <details class="keep-steps">
+      <summary class="keep-steps-summary">Before you cancel or downgrade</summary>
+      <ol class="keep-steps-list">${steps.map(s => `<li>${s}</li>`).join('')}</ol>
+    </details>`;
 }
 
 // ---- DETAIL DRAWER ----
