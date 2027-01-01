@@ -437,3 +437,11 @@ All Bilt 2.0 cards: 10% intro APR for 12 months; cell phone protection; Masterca
 | Bilt Mastercard (original) | $0 (discontinued) |
 | Apple Card | $0 |
 | Amazon Prime Visa | $0 |
+
+## Announced changes (not yet in the numbers)
+
+`data/cards.json` can carry an `upcoming` list on a card: `effective` date, `text`, `source`, `sourceName`, optional `announced`. The site shows it in the card's drawer and as a "change from <month>" marker in the table, and hides it by itself once the effective date has passed. The ranking keeps using today's values; when a change takes effect, update the value and remove the entry. Entries as of 2027-01-01 (from press coverage, to be confirmed on the issuer's page):
+
+- Citi AAdvantage Platinum Select: fee $99 → $150 at renewals after Jan 24, 2027 (first year $0); adds $100 in-flight credit and up to $120 Global Entry/TSA PreCheck (CNBC, Oct 27, 2026).
+
+Removed on 2027-01-01 because they took effect and the verifier applied the values: Amex Platinum FHR two-night minimum, Sapphire Reserve / Reserve for Business Edit credit changes, the three Bilt cards' 2027 changes, and the Southwest Companion Pass bonus cutoff.
