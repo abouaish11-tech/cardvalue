@@ -2858,7 +2858,8 @@
       ],
       "applyUrl": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
       "bestFor": "American Airlines Flyers",
-      "lastVerified": "2027-01-01"
+      "lastVerified": "2027-01-01",
+      "upcoming": {"date": "2027-01-24", "text": "The annual fee rises to $150 (from $99). Citi adds a $100-a-year in-flight statement credit in place of the 25% in-flight discount, a Global Entry or TSA PreCheck credit, and a Walmart+ membership.", "source": "https://www.cnbc.com/2026/10/27/american-airlines-citi-aadvantage-card-fee.html"}
     },
     {
       "id": "marriott_bonvoy_boundless",
