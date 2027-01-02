@@ -936,7 +936,7 @@ function renderCards() {
       </td>
       ${orderedCols.map(c => cellMap[c.key]).join('')}
       <td class="td-apply">${isDiscontinued(card) ? closedBadgeHTML() : `<a href="${card.applyUrl}" target="_blank" rel="noopener" class="apply-link" data-card-id="${card.id}" data-card-name="${card.name}" data-card-issuer="${card.issuer}" data-apply-location="table" onclick="event.stopPropagation()">Apply</a>`}</td>
-      <td class="td-compare"><input type="checkbox" class="compare-check" title="Add to compare" ${isCompared ? 'checked' : ''} /></td>
+      <td class="td-compare"><input type="checkbox" class="compare-check" title="Add to compare" aria-label="Compare ${escHTML(card.name)}" ${isCompared ? 'checked' : ''} /></td>
     `;
 
     el.addEventListener('click', (e) => {
@@ -1260,6 +1260,19 @@ function keepOrDowngradeHTML(card, netValue, totalFee) {
 }
 
 // ---- DETAIL DRAWER ----
+/** One line under the rotating-5% row: the activation rule that decides whether
+ *  the 5% is earned at all. Chase credits the whole quarter once you activate
+ *  before its deadline; Discover only pays from the day you activate. Both
+ *  exclude Walmart and Target from grocery quarters. Copy only: the maths
+ *  above still assumes the cap is maxed. */
+function rotatingActivationText(card) {
+  const discover = /discover/i.test(card.issuer);
+  const rule = discover
+    ? 'Discover pays 5% only from the day you activate, so activate before you shop.'
+    : 'Chase pays 5% on the whole quarter once you activate, as long as you do it before that quarter\'s deadline.';
+  return `Needs activation every quarter, or it all earns 1%. ${rule} Grocery quarters usually exclude Walmart and Target.`;
+}
+
 /** "Can you hit the bonus?" check for the detail drawer.
  *  Compares the visitor's total monthly spending (the same five inputs the
  *  ranking uses) against the bonus spend requirement and window. Pure display:
@@ -1420,6 +1433,11 @@ function openDetail(card) {
           🔄 Rotating ${rb.rate}% (assumes max'd ${rb.quarters || 4} × $${(rb.capPerQuarter || 1500).toLocaleString()}/quarter)
         </td>
         <td class="cat-value" style="color:var(--purple-light);">+$${extraValue.toLocaleString()}</td>
+      </tr>
+      <tr>
+        <td colspan="4" class="rotating-activation">
+          ${rotatingActivationText(card)}
+        </td>
       </tr>
     `;
   }
