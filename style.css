@@ -479,6 +479,7 @@ button, input, select { font-family: inherit; }
 .cat-emoji { display: none; }
 .cat-multiplier { font-size: 12px; color: var(--muted); margin-left: 4px; }
 .cat-value { font-weight: 600; color: var(--ink); }
+.cat-table td.rotating-activation { text-align: left; font-size: 12px; color: var(--muted); line-height: 1.5; padding: 4px 0 10px; }
 .total-row td { font-weight: 600; font-size: 15px; padding-top: 12px; border-top: 2px solid var(--ink); border-bottom: none; color: var(--ink); }
 .fee-summary { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
 .fee-box { background: var(--surface-2); border-radius: var(--radius-sm); padding: 14px 10px; text-align: center; }
